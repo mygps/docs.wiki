@@ -296,8 +296,8 @@ When you enter a parameter name, auto-selection is activated.
 
 
 **Geozone entry control** – notification is sent when the unit enters the specified geozone(s).
-
 To select all **geozones**, select the Select All checkbox.
+
 ![image](https://user-images.githubusercontent.com/8437694/52269595-f2911a00-2957-11e9-9ca8-e1e0774cfada.png)
 
 
@@ -319,5 +319,46 @@ The boundary distance is the radius of the circle with its center in the form of
 
 
 
+![image](https://user-images.githubusercontent.com/8437694/52269248-fc664d80-2956-11e9-8d83-df6f204ad2e3.png)
 
 
+**Sensor monitoring **– the notification is sent when the value of the specified parameter:
+
+is within the range bounded by the lower and upper limits, or
+is outside the range, or
+has an equal value.
+The triggering condition is selected from the drop-down list in the **Triggering **field.
+
+![image](https://user-images.githubusercontent.com/8437694/52269859-a692a500-2958-11e9-8642-885b3166e3b2.png)
+
+**Unit Approaching** – the notification is sent when the unit approaches a different unit at a certain distance. Select units by marking the checkbox opposite the name of the corresponding unit. The notification will be sent when any two selected units approach the specified distance.
+
+The boundary distance is the radius of the circle with its center in the form of the indicated unit, the distance is indicated in kilometers.
+
+![image](https://user-images.githubusercontent.com/8437694/52269879-bad6a200-2958-11e9-9d8e-f9ba9918be90.png)
+
+Minimum overspeeding – the notification is sent when the specified minimum speed limit is exceeded.
+
+To proceed to the next step, click Next.
+
+Notifications
+At this step, you need to specify the type of notification, i. e. the way notifications are delivered to the user.
+
+![image](https://user-images.githubusercontent.com/8437694/52269909-d0e46280-2958-11e9-8fda-b27e69e02559.png)
+
+
+The following notification types are available:
+
+* E-mail – sending notifications to the specified email address. The address is indicated in the additional field, which is displayed after selecting this type of notification;
+* SMS – sending notifications to the specified phone number. The number is indicated in the additional field which is displayed after selecting this type of notification;
+* Online – displaying notifications on the screen in real time. In this case, the following notification will be displayed:
+
+* HTTP – sending notifications to the specified server address. The address is indicated in the additional field, which is displayed after selecting this type of notification;
+* Command – sending a command to the unit. The command is specified in the additional field which is displayed after selecting this type of alert.
+
+
+A text message that the user will see upon receiving a notification should be entered in the Text message field.
+
+You can specify up to two types of notifications. To select an additional type, click ![image](https://user-images.githubusercontent.com/8437694/52269166-cb861880-2956-11e9-9883-057e746e7c30.png). To delete the delivery type, click  in the tab with the corresponding type.
+
+After filling in all the fields, click the Save button to save the changes and create a new notification.
