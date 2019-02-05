@@ -15,7 +15,7 @@ the following functions are available on the Vehicles tab:
 The Vehicles workspace contains two tabs:
 
 * **Groups* - a list of groups of units;*
-* **Units* - a list of units.*
+* **[units](#units)* - a list of units.*
 
 The functional description is given below in the relevant subsections. The bottom of the workspace provides a panel for filtering and searching for units. The panel contains the following elements:
 
@@ -46,3 +46,16 @@ The following elements are located in the line with the name of the unit:
 ![image](https://user-images.githubusercontent.com/8437694/52261378-a7204100-2942-11e9-9764-e5633f6d6d42.png)
 
 
+### Editing
+
+This form is intended for editing information on the unit.
+
+
+![image](https://user-images.githubusercontent.com/8437694/52261696-98865980-2943-11e9-8925-c711ca0c6b6f.png)
+
+
+
+
+![image](https://user-images.githubusercontent.com/8437694/52261603-5826db80-2943-11e9-8398-ee79746e6f17.png)
+
+Click the Save button to save the changes made.
