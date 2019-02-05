@@ -201,3 +201,24 @@ To create a geopoint, click on the icon +  opposite to the Geopoints switch. As 
 
 ![image](https://user-images.githubusercontent.com/8437694/52265983-b73e1d80-294e-11e9-8989-13a53db3c164.png)
 
+
+Each geopoint should belong to a group of geopoints. You can select an existing group or create a new one. To create a new group, click the icon  and enter the name of the new group.
+
+
+Next, fill in the form fields:
+* Geopoint Group;
+* Geopoint name;
+* Description;
+
+After filling the fields, select the required map scale and set the geotag with a mouse click.
+
+![image](https://user-images.githubusercontent.com/8437694/52267295-1fdac980-2952-11e9-9106-41fe774a4314.png)
+
+
+In order to change the geopoint position, click on the point and, without releasing the mouse button, “drag” it to a new location. You can move the point only when the point parameters are open during its creation or editing.
+
+When the mouse is moved over the geopoint, the tooltip displays the name of the geopoint. Click on it to get additional information on the geopoint.
+
+To edit geopoint parameters, maximize the group that includes this geopoint, and click on the icon  ![image](https://user-images.githubusercontent.com/8437694/52261982-878a1800-2944-11e9-9a95-841aa47af768.png) opposite its name.
+
+
