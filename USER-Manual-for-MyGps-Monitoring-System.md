@@ -6,6 +6,7 @@
 * * [Geozones](#Geozones)
 * * [Geopoints](#Geopoints)
 * [Notifications](#Notifications)
+* * [Creating a Notification](#Notifications)
 
 
 # CARS
@@ -233,3 +234,44 @@ MyGps monitoring system allows you to constantly monitor units even in cases whe
 The received notifications are saved as a list. The list of notifications depends on the selected notification in the workspace of ​​the window. To enable display of all notifications, click on the All notifications line.
 
 By clicking on a line, the position of the unit at a given time is displayed on the map.
+
+![image](https://user-images.githubusercontent.com/8437694/52268661-86adb200-2955-11e9-8d43-103b4c16ff13.png)
+
+
+[UP to User Manual](#user-manual)
+***
+###  Creating a Notification
+
+To create a new notification, click on the icon  ![image](https://user-images.githubusercontent.com/8437694/52268993-629ea080-2956-11e9-8800-93e4707ecc7f.png) . As a result, the form for creating a notification will be displayed.
+
+The creation of the notification is divided into four steps.
+
+Name
+Enter the notification name. The name is displayed in the workspace.
+
+![image](https://user-images.githubusercontent.com/8437694/52269248-fc664d80-2956-11e9-8d83-df6f204ad2e3.png)
+
+
+To proceed to the next step, click Next.
+
+Unit
+
+
+Make a list of monitored units by selecting checkboxes with the desired name. To search for units quickly, the Search field is provided. When you enter the name of the unit, auto-selection is activated.
+
+To select all units at once, select the Select All checkbox.
+
+To proceed to the next step, click Next.
+
+Condition
+Specify the condition for sending a notification.
+
+You may create up to three notifications at once. A notification will be sent when all the conditions apply. To create a new condition, click ![image](https://user-images.githubusercontent.com/8437694/52269166-cb861880-2956-11e9-9883-057e746e7c30.png)
+. To delete a condition, click  in the tab with the corresponding name.
+
+
+
+
+
+
+
