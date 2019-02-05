@@ -2,6 +2,7 @@
 * [CARS](#CARS)
 * * [Groups](#groups-of-units)
 * * [Units](#units)
+* [Geo Items](#geo-items)
 
 # CARS
 ***
@@ -65,6 +66,8 @@ This form is intended for editing information on the unit.
 
 Click the Save button to save the changes made.
 
+
+[UP to User Manual](#user-manual)
 ***
 
 # Groups of Units
@@ -95,4 +98,9 @@ The group edit form allows performing the following actions:
 Click the icon Save to save the changes.
 
 To delete the group, click the icon ![image](https://user-images.githubusercontent.com/8437694/52262477-003da400-2946-11e9-8c9c-1c31e5f79d4d.png)  opposite the name of the corresponding group.
+
+[UP to User Manual](#user-manual)
+***
+
+# Geo Items
 
