@@ -3,6 +3,8 @@
 * * [Groups](#groups-of-units)
 * * [Units](#units)
 * [Geo Items](#geo-items)
+* * [Geozones](#Geozones)
+* * [Geopoints](#Geopoints)
 
 # CARS
 ***
@@ -104,3 +106,24 @@ To delete the group, click the icon ![image](https://user-images.githubuserconte
 
 # Geo Items
 
+With the help of Geo-objects, MyGps monitoring system allows you to monitor when the unit visits pre-set locations.
+
+![image](https://user-images.githubusercontent.com/8437694/52263207-f9179580-2947-11e9-973a-dedd985d8672.png)
+
+The following functions are available on the GEOITEMS tab:
+
+
+* Creation and editing of geozones;
+* Creation and editing of geopoints.
+
+At the top of the workspace are the switches Geozone and Geopoint. When you click on a specific switch button, a list of groups is displayed, including the set of geozones or geopoints added, respectively. When you click on the group name, the list of Geo-objects that make up the group unfolds. All geo-objects of the group are displayed on the map. The map is scaled so that all Geo-objects are displayed simultaneously.
+
+The following elements are located in the group header row:
+
+![image](https://user-images.githubusercontent.com/8437694/52264847-09317400-294c-11e9-85bf-ae94f3cf88a2.png)
+
+
+When the group is deleted, all Geo-objects in it are deleted as well.
+
+
+### Geozones
