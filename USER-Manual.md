@@ -169,5 +169,35 @@ To delete a point, click on the unnecessary point, which is the beginning or end
 
 
 
+3. Linear. Geozones with a linear-type shape is designed to create a control zone in the form of a line to cover streets, lanes, etc.
 
+
+To create a geozone, set the first point on the map. Then, clicking on the geozone virtual boundary, form a line of the required length. As is the case of the geozone arbitrary for, each straight line includes three points: the beginning, the end and the middle. You can move and delete these points in the same way.
+
+
+In order to increase the geozone width, set the desired value in the additional field Geozone width. This will make the geozone more visible for a small scale map.
+
+
+In order to complete the geozone construction, double-click the button on the location of the last point.
+
+![image](https://user-images.githubusercontent.com/8437694/52265552-ca9cb900-294d-11e9-902a-ab8386ef6f7e.png)
+
+In order to change the location of the boundaries of the geozone with a linear shape, click on any point of the border and, without releasing the mouse button, drag it to a new location.
+
+When the mouse is moved over the geozone, the tooltip displays the geozone name. Click on it to get additional information on the geozone.
+
+To edit the geozone parameters, you should unfold the group that includes this geozone, and click on the icon  ![image](https://user-images.githubusercontent.com/8437694/52261982-878a1800-2944-11e9-9a95-841aa47af768.png) opposite its name.
+
+
+[UP to User Manual](#user-manual)
+***
+
+### Geopoints
+
+
+he geopoint is specified coordinates of a city or tags.
+
+To create a geopoint, click on the icon +  opposite to the Geopoints switch. As a result, the form for creating a geopoint will be displayed on the screen.
+
+![image](https://user-images.githubusercontent.com/8437694/52265983-b73e1d80-294e-11e9-8989-13a53db3c164.png)
 
