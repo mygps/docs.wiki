@@ -6,7 +6,7 @@
 * * [Geozones](#Geozones)
 * * [Geopoints](#Geopoints)
 * [Notifications](#Notifications)
-* * [Creating a Notification](#Notifications)
+* * [Creating a Notification](#creating-a-notification)
 
 
 # CARS
@@ -261,15 +261,61 @@ Make a list of monitored units by selecting checkboxes with the desired name. To
 
 To select all units at once, select the Select All checkbox.
 
+
+![image](https://user-images.githubusercontent.com/8437694/52269444-86aeb180-2957-11e9-8a0b-13d7c445402f.png)
+
 To proceed to the next step, click Next.
 
 Condition
 Specify the condition for sending a notification.
 
+
+![image](https://user-images.githubusercontent.com/8437694/52269499-ae9e1500-2957-11e9-9a99-f0ef012ec8a7.png)
+
+
 You may create up to three notifications at once. A notification will be sent when all the conditions apply. To create a new condition, click ![image](https://user-images.githubusercontent.com/8437694/52269166-cb861880-2956-11e9-9883-057e746e7c30.png)
 . To delete a condition, click  in the tab with the corresponding name.
+In the Type field, select the type of monitoring that will be used to monitor the unit. The type list is not editable.
+
+The set of form fields depends on the selected type. The following types are available:
+
+1. Parameter control – the notification is sent when the value of the specified parameter:
+
+* is within the range bounded by the lower and upper limits, or
+* is outside the range, or
+* has an equal value.
 
 
+
+The triggering condition is selected from the drop-down list in the Triggering field.
+
+When you enter a parameter name, auto-selection is activated.
+
+![image](https://user-images.githubusercontent.com/8437694/52269549-d4c3b500-2957-11e9-8f99-7c05bed45318.png)
+
+
+
+**Geozone entry control** – notification is sent when the unit enters the specified geozone(s).
+
+To select all **geozones**, select the Select All checkbox.
+![image](https://user-images.githubusercontent.com/8437694/52269595-f2911a00-2957-11e9-9ca8-e1e0774cfada.png)
+
+
+Geozone exit control – the notification is sent when the unit leaves the specified geozone.
+
+To select all geozones, select the **Select All** checkbox.
+
+**Geopoint approach** – the notification is sent when the unit approaches the specified geopoint at a certain distance.
+
+The boundary distance is the radius of the circle with its center in the form of the indicated point, the distance is indicated in kilometers.
+
+![image](https://user-images.githubusercontent.com/8437694/52269636-0f2d5200-2958-11e9-9cb7-d1d9efa2025c.png)
+
+**Distancing from the geopoint** – the notification is sent when the unit moves away from the specified geopoint at a certain distance.
+
+The boundary distance is the radius of the circle with its center in the form of the indicated point; the distance is indicated in kilometers.
+
+**Loss of communication** – the notification is sent when the time between messages from the unit exceeds the specified limit value.
 
 
 
