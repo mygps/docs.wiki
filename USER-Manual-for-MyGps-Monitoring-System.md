@@ -362,3 +362,6 @@ A text message that the user will see upon receiving a notification should be en
 You can specify up to two types of notifications. To select an additional type, click ![image](https://user-images.githubusercontent.com/8437694/52269166-cb861880-2956-11e9-9883-057e746e7c30.png). To delete the delivery type, click  in the tab with the corresponding type.
 
 After filling in all the fields, click the Save button to save the changes and create a new notification.
+
+[UP to User Manual](#user-manual)
+***
