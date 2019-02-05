@@ -125,5 +125,24 @@ The following elements are located in the group header row:
 
 When the group is deleted, all Geo-objects in it are deleted as well.
 
+[UP to User Manual](#user-manual)
+***
+
 
 ### Geozones
+
+The geozone is a virtually specified area on the electronic map of the system.
+
+To create a geozone, click  + opposite the Geozones switch. As a result, the form for creating a geozone will be displayed on the screen.
+
+![image](https://user-images.githubusercontent.com/8437694/52265112-c4f2a380-294c-11e9-920f-eb64bf824a8b.png)
+
+Each geozone must belong to a group of geozones. You can select an existing group or create a new one. To create a new group, click on the icon +   and enter the name of the new group.
+
+Then fill in the form fields:
+
+Color – Geozone color selected from the palette;
+* Geozone name;
+* Maximum speed – Maximum speed within the geozone. Later, this value can be used to configure notifications when the unit exceeds the maximum speed within the current geozone;
+* Description;
+* Time Window. 
