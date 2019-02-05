@@ -146,3 +146,28 @@ Color – Geozone color selected from the palette;
 * Maximum speed – Maximum speed within the geozone. Later, this value can be used to configure notifications when the unit exceeds the maximum speed within the current geozone;
 * Description;
 * Time Window. 
+
+There are three types of geozones:
+
+1. Round. If you select the round shape, you should set the geozone center on the map and, without releasing the mouse button, select the desired radius, and then release the mouse button.
+
+In order to move the geozone, you should click on its center and, without releasing the mouse button, change its location. Using the point on the circle boundary of the, you can change the radius of the geozone in the same way.
+
+![image](https://user-images.githubusercontent.com/8437694/52265378-5c57f680-294d-11e9-95d4-4db1f41ab919.png)
+
+
+
+
+2. Arbitrary. This form is designed to create a geozone of any shape with any number of points, which allows achieving high accuracy in the formation of the geozone boundary. To create a geozone, set the first point on the map. Then, clicking on the virtual geozone boundary, form the control area of ​​the required shape. To complete the form construction, click on the first point.
+
+![image](https://user-images.githubusercontent.com/8437694/52265442-8b6e6800-294d-11e9-861c-b6031b0d1b63.png)
+
+Each straight line consists of three points: the beginning, the end and the middle, which is designated by a point of a different color. The points are movable: you need to click on any point of the border and, without releasing the mouse button, drag it to a new location. When you move the middle point, two new straight lines are created, on which the points denoting their middle are displayed.
+
+
+To delete a point, click on the unnecessary point, which is the beginning or end of the line, with the left mouse button. The boundary is formed between the two extreme points.
+
+
+
+
+
