@@ -14,8 +14,8 @@ the following functions are available on the Vehicles tab:
 
 The Vehicles workspace contains two tabs:
 
-* **Groups* - a list of groups of units;*
-* **[units](#units)* - a list of units.*
+* **[Groups](#groups-of-units)* - a list of groups of units;*
+* **[Units](#units)* - a list of units.*
 
 The functional description is given below in the relevant subsections. The bottom of the workspace provides a panel for filtering and searching for units. The panel contains the following elements:
 
@@ -59,3 +59,25 @@ This form is intended for editing information on the unit.
 ![image](https://user-images.githubusercontent.com/8437694/52261603-5826db80-2943-11e9-8398-ee79746e6f17.png)
 
 Click the Save button to save the changes made.
+
+***
+
+# Groups of Units
+
+The Groups tab contains a list of independently created groups and serves to combine objects.
+
+![image](https://user-images.githubusercontent.com/8437694/52261829-fdda4a80-2943-11e9-88b1-99c804e457c4.png)
+
+The following elements are located in the group header line:
+![image](https://user-images.githubusercontent.com/8437694/52261871-25c9ae00-2944-11e9-9426-a53180e65a03.png)
+
+
+When you click on the group name, the list of objects included in the group maximizes. All group objects are displayed on the map. The map is scaled so that all objects are displayed simultaneously.
+
+If several groups are maximized, all objects included in the maximized groups will be displayed on the map.
+
+A set of object controls repeats a set of controls available on the [Units](#units) tab.
+
+### Edit the group
+
+To edit the group, click the icon ![image](https://user-images.githubusercontent.com/8437694/52261982-878a1800-2944-11e9-9a95-841aa47af768.png) opposite the name of the corresponding group, which opens the form Edit the group.
