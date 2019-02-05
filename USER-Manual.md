@@ -1,5 +1,9 @@
-# Vehicles
+# CARS
+***
+
 On the Vehicles tab, the current position and state of the units are monitored. This is the main tab of the program.
+![capture](https://user-images.githubusercontent.com/8437694/52261006-565c1880-2941-11e9-8829-9331d8f284b2.PNG)
+
 the following functions are available on the Vehicles tab:
 
 * Creating a group of units;
@@ -14,3 +18,31 @@ The Vehicles workspace contains two tabs:
 * **Units* - a list of units.*
 
 The functional description is given below in the relevant subsections. The bottom of the workspace provides a panel for filtering and searching for units. The panel contains the following elements:
+
+![capture](https://user-images.githubusercontent.com/8437694/52260849-ccac4b00-2940-11e9-9621-d1860841918e.PNG)
+
+When the status is selected, the Groups and units tabs display units only with the selected status. 
+
+*  available after activation in settings menu.
+
+***
+# Units
+
+***
+When the Units switch is clicked, a list of units is displayed. The list contains units that are independently added by the user from the general list of units. The map will display all units of the generated list. The information on the units is updated automatically every 20 seconds.
+
+*** _Attention! Units are created and edited in the Admin panel._**
+
+To add units, a drop-down list is provided. Add an unit by clicking on its name. To add or remove all units, select Select All or Delete All, respectively.
+
+
+
+![image](https://user-images.githubusercontent.com/8437694/52261267-4b55b800-2942-11e9-8293-7abe40c448be.png)
+
+To search for units quickly, a text field is provided. Search is performed as new characters are entered.
+
+The following elements are located in the line with the name of the unit:
+
+![image](https://user-images.githubusercontent.com/8437694/52261378-a7204100-2942-11e9-9764-e5633f6d6d42.png)
+
+
