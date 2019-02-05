@@ -1,3 +1,8 @@
+# User Manual
+* [CARS](#CARS)
+* * [Groups](#groups-of-units)
+* * [Units](#units)
+
 # CARS
 ***
 
@@ -81,3 +86,13 @@ A set of object controls repeats a set of controls available on the [Units](#uni
 ### Edit the group
 
 To edit the group, click the icon ![image](https://user-images.githubusercontent.com/8437694/52261982-878a1800-2944-11e9-9a95-841aa47af768.png) opposite the name of the corresponding group, which opens the form Edit the group.
+
+The group edit form allows performing the following actions:
+* Change the group name;
+* Change the group icon;
+* Change the list of objects in the group.
+
+Click the icon Save to save the changes.
+
+To delete the group, click the icon ![image](https://user-images.githubusercontent.com/8437694/52262477-003da400-2946-11e9-8c9c-1c31e5f79d4d.png)  opposite the name of the corresponding group.
+
