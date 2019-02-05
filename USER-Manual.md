@@ -5,6 +5,8 @@
 * [Geo Items](#geo-items)
 * * [Geozones](#Geozones)
 * * [Geopoints](#Geopoints)
+* [Notifications](#Notifications)
+
 
 # CARS
 ***
@@ -222,3 +224,12 @@ When the mouse is moved over the geopoint, the tooltip displays the name of the 
 To edit geopoint parameters, maximize the group that includes this geopoint, and click on the icon  ![image](https://user-images.githubusercontent.com/8437694/52261982-878a1800-2944-11e9-9a95-841aa47af768.png) opposite its name.
 
 
+[UP to User Manual](#user-manual)
+***
+# Notifications
+
+MyGps monitoring system allows you to constantly monitor units even in cases where you do not have a computer nearby or Internet access. You can send notifications via both e-mail and SMS messages. Unauthorized movement of the unit, when it is supposed to be in the parking lot, exceeding the speed limit in a certain geozone, etc. – notifications of these actions will allow controlling the activity of the unit without constant analysis and data monitoring.
+
+The received notifications are saved as a list. The list of notifications depends on the selected notification in the workspace of ​​the window. To enable display of all notifications, click on the All notifications line.
+
+By clicking on a line, the position of the unit at a given time is displayed on the map.
