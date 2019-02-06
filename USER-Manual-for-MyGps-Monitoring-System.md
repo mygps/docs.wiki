@@ -470,3 +470,141 @@ The screen consists of 3 graphs showing the difference between the planned and a
 ***
 
 # Create Plan
+
+To create a plan, click on the icon ![image](https://user-images.githubusercontent.com/8437694/52268993-629ea080-2956-11e9-8800-93e4707ecc7f.png) next to the name of the “PLAN” tab in the workspace.
+
+The screen will display the form of creating a plan, divided into tabs:
+
+* Name
+* Units
+* Works
+* Cost
+* Last Maintenance
+
+### Name
+![image](https://user-images.githubusercontent.com/8437694/52328842-71468f80-2a0a-11e9-88e5-dad31eb19f0e.png)
+
+The name of the plan is filled in any form. After specifying the name, press the «Next» button.
+
+
+### Units
+![image](https://user-images.githubusercontent.com/8437694/52328869-8b806d80-2a0a-11e9-8565-64226eea138a.png)
+
+The unit selection tab is a list of available units with current mileage and engine hours. For the convenience of selecting the necessary units, a search by the name of the unit, as well as filters by the presence of mileage and engine hours counters, are implemented.
+
+
+ ![image](https://user-images.githubusercontent.com/8437694/52326988-e82c5a00-2a03-11e9-950f-a112015f35a8.png) **Note:**  
+Depending on the availability of mileage and engine hours counters, various calculation algorithms are available for prediction of the date of the onset of maintenance.
+
+_After selecting the necessary units for the plan, press the «Next» button._
+
+### Works
+
+It's necessary to specify the type of work and calculation algorithm to add work.
+
+![image](https://user-images.githubusercontent.com/8437694/52328948-cd111880-2a0a-11e9-8d6b-3061e69418e8.png)
+
+
+Types of Works:
+
+* Lubricants
+* Planned maintenance
+* Repair
+* Tire replacement
+
+
+If you need to specify your own type of work, please, enter it in any form.
+
+![image](https://user-images.githubusercontent.com/8437694/52326988-e82c5a00-2a03-11e9-950f-a112015f35a8.png) **Note:**  
+
+Your own type of work will be calculated as Other type of work of the [Maintenance Statistics](#maintenance-statistics) chart of the Dashboard.
+
+
+
+* **Calculation Algorithm:**
+
+**Date**. When this calculation algorithm is selected, an additional field for entering the date of the planned maintenance appears. The calculation algorithm is available for all units.
+
+![image](https://user-images.githubusercontent.com/8437694/52329094-31cc7300-2a0b-11e9-8dab-44de714ed806.png)
+
+* **Period of Time. **When this calculation algorithm is selected, an additional field for entering the maintenance period in days appears. The calculation algorithm is available for all units.
+
+
+![image](https://user-images.githubusercontent.com/8437694/52329140-588aa980-2a0b-11e9-8f75-467816d07928.png)
+
+* **Engine Hours.** When this calculation algorithm is selected, an additional field for entering the value of the engine hours, at which maintenance is planned, appears. The calculation algorithm is available for units with counter of engine hours.
+
+![image](https://user-images.githubusercontent.com/8437694/52329172-748e4b00-2a0b-11e9-8384-f50177d00508.png)
+
+* **Engine Hours Period.** When this calculation algorithm is selected, an additional field for entering the maintenance period in engine hours appears. The calculation algorithm is available for units with counter of engine hours.
+
+![image](https://user-images.githubusercontent.com/8437694/52329228-8e2f9280-2a0b-11e9-87bd-1573d1e5b67f.png)
+
+
+* **Mileage.** When this calculation algorithm is selected, an additional field for entering the mileage value, at which the maintenance is planned, appears. The calculation algorithm is available for units with counter of mileage.
+
+![image](https://user-images.githubusercontent.com/8437694/52329250-a69fad00-2a0b-11e9-807b-121208d9b361.png)
+
+* **Mileage Period**. When this calculation algorithm is selected, an additional field for entering the mainatenance period in distance measuring units appears. The calculation algorithm is available for units with counter of mileage.
+
+![image](https://user-images.githubusercontent.com/8437694/52329291-ca62f300-2a0b-11e9-9aa9-7221953d46e2.png)
+
+To add another work to the plan, click on the icon ![image](https://user-images.githubusercontent.com/8437694/52268993-629ea080-2956-11e9-8800-93e4707ecc7f.png) . Up to 5 works can be added to the plan..
+
+After specifying all the necessary types of work, click «Next» button..
+
+### Cost
+
+
+![image](https://user-images.githubusercontent.com/8437694/52329411-23328b80-2a0c-11e9-8889-0238e1a4511a.png)
+
+
+This tab is a list of previously mentioned works, for each of which you must specify::
+
+*** Duration of work. **Specified in the format hh:mm.
+*** Cost of work. **It is specified in the currency of the user account. The currency is not selected by default. To specify the currency please go to the user interface settings.
+* **Materials.** The materials used for performance of work are specified in any format.
+* **Cost of materials.** It is specified in the currency of the user account. The currency is not selected by default. To specify the currency please go to the user interface settings.
+
+After specifying all the costs on each job, press “Next” button.
+
+
+### Last Maintenance
+
+
+This tab is a list of the works, containing a list of units. Depending on the calculation algorithm it's necessary to specify data on the last maintenance work for each unit.
+
+It's necessary to specify last maintenance date or purchase date if the calculation algorithm is “Period of time”.
+
+![image](https://user-images.githubusercontent.com/8437694/52329483-54ab5700-2a0c-11e9-904e-a610ec2d139e.png)
+
+It's necessary to specify the number of engine hours at the time of last maintenance if the calculation algorithm is **“ Engine Hours Period ”**
+
+![image](https://user-images.githubusercontent.com/8437694/52329554-87ede600-2a0c-11e9-9a40-81b136fb497e.png)
+
+It's necessary to specify the mileage at the time of the last maintenance if the calculation algorithm is **“Mileage Period”**
+
+![image](https://user-images.githubusercontent.com/8437694/52329578-a2c05a80-2a0c-11e9-8902-482ce3287a71.png)
+
+
+It's possible to specify data for the multiple units by checkboxes and entering data in the “For all selected units” field.
+
+After specifying all the data on the last maintenance, press the “ Save ” button to complete the creation of the plan.
+
+[UP to User Manual](#user-manual)
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
