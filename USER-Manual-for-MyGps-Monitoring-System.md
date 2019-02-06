@@ -408,8 +408,8 @@ The dashboard is divided into 4 screens:
 
 * [Maintenance Statistics](#maintenance-statistics)
 * [Nearest Maintenance](#nearest-maintenance)
-* Budget
-* Completed Maintenance
+* [Budget](#budget)
+* [Completed Maintenance](#completed-maintenance)
 
 ###  Maintenance Statistics
 ![image](https://user-images.githubusercontent.com/8437694/52327331-342bce80-2a05-11e9-9891-8af828e626de.png)
@@ -441,4 +441,17 @@ The table presents the following data:
 **Maintenance Status:**
 
 ![image](https://user-images.githubusercontent.com/8437694/52327720-83263380-2a06-11e9-8d8d-5303ebd32f77.png)
+
+
+### Budget
+
+
+![image](https://user-images.githubusercontent.com/8437694/52327790-bd8fd080-2a06-11e9-8cb8-c98afabb71e0.png)
+
+
+### Completed Maintenance
+
+![image](https://user-images.githubusercontent.com/8437694/52327852-f62faa00-2a06-11e9-894d-978384fea4e8.png)
+
+
 
