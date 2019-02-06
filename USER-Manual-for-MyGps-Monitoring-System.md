@@ -574,7 +574,7 @@ After specifying all the costs on each job, press “Next” button.
 
 This tab is a list of the works, containing a list of units. Depending on the calculation algorithm it's necessary to specify data on the last maintenance work for each unit.
 
-It's necessary to specify last maintenance date or purchase date if the calculation algorithm is “Period of time”.
+It's necessary to specify last maintenance date or purchase date if the calculation algorithm is **“Period of time”**.
 
 ![image](https://user-images.githubusercontent.com/8437694/52329483-54ab5700-2a0c-11e9-904e-a610ec2d139e.png)
 
@@ -587,7 +587,7 @@ It's necessary to specify the mileage at the time of the last maintenance if the
 ![image](https://user-images.githubusercontent.com/8437694/52329578-a2c05a80-2a0c-11e9-8902-482ce3287a71.png)
 
 
-It's possible to specify data for the multiple units by checkboxes and entering data in the “For all selected units” field.
+It's possible to specify data for the multiple units by checkboxes and entering data in the **“For all selected units”** field.
 
 After specifying all the data on the last maintenance, press the “ Save ” button to complete the creation of the plan.
 
