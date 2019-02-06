@@ -8,6 +8,8 @@
 * [Notifications](#Notifications)
 * * [Creating a Notification](#creating-a-notification)
 * [Maintenance](#maintenance)
+* * [Plans](#1-plan)
+* * * [List of Plans](#list-of-plans)
 
 # CARS
 ***
@@ -374,5 +376,11 @@ The “Maintenance” module is intended to plan and monitor vehicle maintenance
 
 The tab is intended to plan works and costs on vehicle maintenance, as well as for monitoring data on completed, planned and overdue works, presented in graphical form.
 
+The tab is divided into a [List of Plans](#list-of-plans) in the workspace and a dashboard. 
+
 ![image](https://user-images.githubusercontent.com/8437694/52326578-9f27d600-2a02-11e9-934f-3cfbfb23a7d6.png)
+
+
+### List of Plans
+
 
