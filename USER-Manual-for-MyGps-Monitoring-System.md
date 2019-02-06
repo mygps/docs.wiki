@@ -10,6 +10,7 @@
 * [Maintenance](#maintenance)
 * * [Plans](#1-plan)
 * * * [List of Plans](#list-of-plans)
+* * * [Dashboard](#dashboard)
 
 # CARS
 ***
@@ -376,11 +377,68 @@ The “Maintenance” module is intended to plan and monitor vehicle maintenance
 
 The tab is intended to plan works and costs on vehicle maintenance, as well as for monitoring data on completed, planned and overdue works, presented in graphical form.
 
-The tab is divided into a [List of Plans](#list-of-plans) in the workspace and a dashboard. 
+The tab is divided into a [List of Plans](#list-of-plans) in the workspace and a [dashboard](#dashboard) . 
 
-![image](https://user-images.githubusercontent.com/8437694/52326578-9f27d600-2a02-11e9-934f-3cfbfb23a7d6.png)
-
+![image](https://user-images.githubusercontent.com/8437694/52326900-8d92fe00-2a03-11e9-8d9d-d38ac79babce.png)
 
 ### List of Plans
 
+
+![image](https://user-images.githubusercontent.com/8437694/52326942-b74c2500-2a03-11e9-8a22-c988a57415f1.png)
+
+The workspace is a list of all the plans of an account. The number of works in the plan is displayed opposite each plan. When you click on the plan, the list of the plan works is displayed, and the information panel displays data on the plan for the period +/- 30 days from the current date by default. If necessary, the user can change the period in the corresponding period change field.
+
+ ![image](https://user-images.githubusercontent.com/8437694/52326988-e82c5a00-2a03-11e9-950f-a112015f35a8.png) **Note:**
+
+_The maximum possible period: +/- 30 days from the current date._
+
+
+When you click on the ![image](https://user-images.githubusercontent.com/8437694/52327115-5c66fd80-2a04-11e9-935f-7f293cb9eb30.png)
+  icon the maintenance schedule on the plan will be opened in the dashboard place. Read more about the schedule on the Schedule page. .
+
+[UP to User Manual](#user-manual)
+***
+### Dashboard
+
+
+![image](https://user-images.githubusercontent.com/8437694/52327242-dd25f980-2a04-11e9-8744-600e70d74054.png)
+
+The dashboard is divided into 4 screens:
+
+
+* [Maintenance Statistics](#maintenance-statistics)
+* [Nearest Maintenance](#nearest-maintenance)
+* Budget
+* Completed Maintenance
+
+###  Maintenance Statistics
+![image](https://user-images.githubusercontent.com/8437694/52327331-342bce80-2a05-11e9-9891-8af828e626de.png)
+
+
+The **Maintenance Statistics** screen is presented in the form of 2 charts and general information on the works:
+
+The work status chart displays the percentage of completed, planned, and overdue maintenance works for a specified period of time.
+The work types chart shows the percentage of all work of the plan (s) by type for a specified period of time.
+Information on the completed works includes: Budget for works, Actual expenses, Excess of budget, Number of completed works, Number of units.
+Information on planned works includes: Budget for works, Number of works, Number of units
+Information on overdue works: Budget for work, Number of works, Number of units
+
+### Nearest Maintenance
+
+![image](https://user-images.githubusercontent.com/8437694/52327607-2460ba00-2a06-11e9-9e24-71d6c58ccfad.png)
+
+
+The Nearest Maintenance screen is a table displaying information about the nearest maintenance or overdue maintenance works.
+
+The table presents the following data:
+
+* Unit name
+* Date of planned maintenance work
+* Maintenance Status
+* Type of work
+
+
+**Maintenance Status:**
+
+![image](https://user-images.githubusercontent.com/8437694/52327720-83263380-2a06-11e9-8d8d-5303ebd32f77.png)
 
