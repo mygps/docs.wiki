@@ -15,7 +15,7 @@
 * * * *  [Nearest Maintenance](#nearest-maintenance)
 * * * *  [Budget](#budget)
 * * * *  [Completed Maintenance](#completed-maintenance)
-* 
+* * [Create Plan](#create-plan)
 
 # CARS
 ***
