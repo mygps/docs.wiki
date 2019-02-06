@@ -11,6 +11,11 @@
 * * [Plans](#1-plan)
 * * * [List of Plans](#list-of-plans)
 * * * [Dashboard](#dashboard)
+* * * *  [Maintenance Statistics](#maintenance-statistics)
+* * * *  [Nearest Maintenance](#nearest-maintenance)
+* * * *  [Budget](#budget)
+* * * *  [Completed Maintenance](#completed-maintenance)
+* 
 
 # CARS
 ***
@@ -453,5 +458,15 @@ The table presents the following data:
 
 ![image](https://user-images.githubusercontent.com/8437694/52327852-f62faa00-2a06-11e9-894d-978384fea4e8.png)
 
+The screen consists of 3 graphs showing the difference between the planned and actual costs of the maintenance work performed:
+
+* **Works**. Displays the difference between the planned and actual costs of providing maintenance services.
+* **Materials**. Displays the difference between the planned and actual costs of materials required for maintenance work.
+* **Total**. Displays the difference between the planned and actual costs of work performed, taking into account the cost of services and materials.
 
 
+
+[UP to User Manual](#user-manual)
+***
+
+# Create Plan
