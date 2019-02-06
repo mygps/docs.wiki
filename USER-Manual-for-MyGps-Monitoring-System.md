@@ -7,7 +7,7 @@
 * * [Geopoints](#Geopoints)
 * [Notifications](#Notifications)
 * * [Creating a Notification](#creating-a-notification)
-
+* [Maintenance](#maintenance)
 
 # CARS
 ***
@@ -365,3 +365,14 @@ After filling in all the fields, click the Save button to save the changes and c
 
 [UP to User Manual](#user-manual)
 ***
+
+# Maintenance
+
+The “Maintenance” module is intended to plan and monitor vehicle maintenance, as well as to predict the onset of a maintenance date based on engine hours and vehicle mileage. The module is divided into 2 main tabs:
+
+### 1. Plan
+
+The tab is intended to plan works and costs on vehicle maintenance, as well as for monitoring data on completed, planned and overdue works, presented in graphical form.
+
+![image](https://user-images.githubusercontent.com/8437694/52326578-9f27d600-2a02-11e9-934f-3cfbfb23a7d6.png)
+
